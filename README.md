@@ -6,7 +6,7 @@ Hedgehog is my combat robot, built for the 2026 RoboChallenge competition. It is
 
 The main goals of the project were to build a compact and reliable robot while keeping the design relatively simple and within the 500g weight limit.
 
-*[Final robot photo / demo GIF]*
+![Antweight-BattleBot](Media/cover.jpeg)
 
 ## Technical Specifications
 
