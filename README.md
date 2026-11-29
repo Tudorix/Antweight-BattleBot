@@ -58,8 +58,6 @@ This increases the torque available at the weapon while reducing its rotational 
 
 The maximum weapon speed is approximately **5200 RPM**. During testing, this speed provided a good compromise between weapon energy and robot stability, without causing excessive gyroscopic effects during turns.
 
-*[Weapon spin-up video / GIF]*
-
 # Challenges
 
 ## 1. Printing PA6/66
@@ -78,7 +76,7 @@ Some of the electronic components I had available, especially the ESCs and the F
 
 One of the solutions was shortening the ESC cables. This reduced unnecessary weight and made cable management significantly easier, allowing all the components to fit inside the chassis.
 
-*[Internal electronics photo]*
+![Antweight-BattleBot](Media/cables.jpeg)
 
 # Possible Improvements
 
