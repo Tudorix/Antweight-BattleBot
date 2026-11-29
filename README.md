@@ -68,6 +68,8 @@ The biggest problems were warping and poor adhesion to the print bed. I improved
 
 I also found that increasing the printing temperature and reducing cooling resulted in cleaner and more consistent Nylon parts.
 
+![Antweight-BattleBot](Media/nylon.jpeg)
+
 ## 2. Space and Weight Management
 
 Keeping the robot both compact and under the 500g weight limit was another major challenge.
