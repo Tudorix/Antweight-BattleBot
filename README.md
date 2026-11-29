@@ -30,15 +30,13 @@ The frame is 3D-printed from Nylon PA6/66, a material I found to be strong, rigi
 
 The drivetrain uses two N20 500 RPM motors. The wheels are printed from 95A TPU and have a radius larger than half the thickness of the robot. Because of this, they extend past both the top and bottom of the chassis, allowing Hedgehog to drive both right-side up and upside down.
 
-*[Drivetrain CAD / photo]*
-
 The side armor is also made from TPU 95A. I chose a flexible material to help absorb energy from impacts instead of transferring all of it directly into the chassis.
 
 Instead of using solid blocks of TPU, I designed the armor with multiple spike-like structures. This allows individual sections to deform during an impact rather than transferring the force through the entire armor.
 
 These spikes are also the reason I named the robot **Hedgehog**.
 
-*[Side armor photo]*
+![Antweight-BattleBot](Media/final.png)
 
 ## The Weapon
 
@@ -50,7 +48,7 @@ Initially, I considered manufacturing the weapon from a single solid block of st
 
 The final design instead uses stacked steel plates with two sharp impact points, allowing the weapon to remain relatively light while providing more effective contact with opposing robots compared to the initial, duller design.
 
-*[Weapon CAD / assembly photo]*
+![Antweight-BattleBot](Media/weapon.png)
 
 The weapon transmission uses a **13-tooth motor pulley** and a **25-tooth weapon pulley**, resulting in:
 
