@@ -104,9 +104,6 @@ A future improvement would be to manufacture silicone tires or wheels, which cou
 
 I want to use better and more reliable motors for both the weapon and the drivetrain to improve performance and achieve higher speeds.
 
-# Demo
-
-*[Competition / driving / weapon test video]*
 
 # RoboChallenge 2026
 
@@ -118,4 +115,4 @@ However, I got the chance to meet some really talented and cool people at the ev
 
 I'm really excited for the next antweight competition, where I hope to compete with **Hedgehog V2**!
 
-*[Competition photos / results]*
+![Antweight-BattleBot](Media/fight.gif)
